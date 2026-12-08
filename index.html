@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Mahnaz Farahi, full stack developer."
+    />
+    <title>Mahnaz Farahi | Full Stack Developer</title>
+    <!--icon and font links-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Main navigation">
+        <a href="#top" class="logo" aria-label="Home">
+          <span class="logo-mark">MF</span>
+          <span class="logo-text">Mahnaz Farahi</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Light / dark switch -->
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+          >
+            <span class="icon-sun" aria-hidden="true">☀</span>
+            <span class="icon-moon" aria-hidden="true">☾</span>
+          </button>
+
+          <a href="#contact" class="btn btn-outline nav-cta">Hire me</a>
+
+          <!-- Mobile menu button -->
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!--Hero-->
+      <section class="hero" id="hero">
+        <div class="container hero-inner">
+          <h1 class="hero-title">
+            I'm <span class="highlight">Mahnaz Farahi</span><br />
+            <span class="hero-role">Full Stack Developer</span>
+          </h1>
+
+          <p class="hero-sub">
+            I build fast, responsive websites and web apps, from the interface
+            to the database.
+          </p>
+
+          <div class="hero-photo-wrap">
+            <!-- Floating info cards -->
+            <aside class="float-card card-review" aria-label="Client review">
+              <p class="card-label">Client review</p>
+              <p class="card-text">
+                "Great communication and clean, reliable work."
+              </p>
+              <p class="card-rating">
+                <span aria-hidden="true">★★★★★</span>
+                <span class="sr-only">5 out of 5</span>
+              </p>
+            </aside>
+
+            <img
+              class="hero-photo"
+              src="assets/images/profile.jpg"
+              alt="Portrait of Mahnaz Farahi"
+              width="420"
+              height="520"
+            />
+
+            <aside
+              class="float-card card-expertise"
+              aria-label="Expertise levels"
+            >
+              <p class="card-label">My expertise</p>
+              <ul class="meter-list">
+                <li>
+                  <span>Frontend</span>
+                  <meter min="0" max="100" value="90">90%</meter>
+                </li>
+                <li>
+                  <span>Backend</span>
+                  <meter min="0" max="100" value="80">80%</meter>
+                </li>
+                <li>
+                  <span>Database</span>
+                  <meter min="0" max="100" value="75">75%</meter>
+                </li>
+              </ul>
+            </aside>
+          </div>
+
+          <a href="#projects" class="btn btn-primary hero-cta">My projects</a>
+        </div>
+      </section>
+
+      <!--about-->
+      <section class="section about" id="about">
+        <div class="container about-inner">
+          <h2 class="section-title">Who am I?</h2>
+
+          <figure class="about-photo">
+            <img
+              src="assets/images/about.jpg"
+              alt="Mahnaz Farahi working at a desk"
+              width="320"
+              height="400"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="about-text">
+            <p>
+              I'm a full stack web developer. I work with HTML, CSS, JavaScript
+              and I am learning modern frameworks to build complete
+              applications.
+            </p>
+            <p>
+              Programming is my passion. I enjoy turning an idea into something
+              people can open in a browser and actually use.
+            </p>
+            <p>Outside of code, I like [your hobby] and [another hobby].</p>
+            <a href="#projects" class="btn btn-primary">Show my projects</a>
+          </div>
+
+          <ul class="stats" aria-label="Quick facts">
+            <li class="stat">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Years learning and building</span>
+            </li>
+            <li class="stat">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Projects completed</span>
+            </li>
+            <li class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Responsive layouts</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!--skills-->
+      <section class="section skills" id="skills">
+        <div class="container">
+          <h2 class="section-title">My skills</h2>
+          <p class="section-intro">
+            Technologies I use to build things from front to back.
+          </p>
+
+          <ul class="skills-grid">
+            <li class="skill">
+              <i class="devicon-html5-plain colored" aria-hidden="true"></i>
+              <span>HTML</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-css3-plain colored" aria-hidden="true"></i>
+              <span>CSS</span>
+            </li>
+            <li class="skill">
+              <i
+                class="devicon-javascript-plain colored"
+                aria-hidden="true"
+              ></i>
+              <span>JavaScript</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-react-original colored" aria-hidden="true"></i>
+              <span>React</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-nodejs-plain colored" aria-hidden="true"></i>
+              <span>Node.js</span>
+            </li>
+            <li class="skill">
+              <!-- No "colored" class: Express is black, so it follows the theme text color -->
+              <i class="devicon-express-original" aria-hidden="true"></i>
+              <span>Express</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-mongodb-plain colored" aria-hidden="true"></i>
+              <span>MongoDB</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-mysql-plain colored" aria-hidden="true"></i>
+              <span>MySQL</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-python-plain colored" aria-hidden="true"></i>
+              <span>Python</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-git-plain colored" aria-hidden="true"></i>
+              <span>Git</span>
+            </li>
+            <li class="skill">
+              <i
+                class="devicon-tailwindcss-original colored"
+                aria-hidden="true"
+              ></i>
+              <span>Tailwind CSS</span>
+            </li>
+            <li class="skill">
+              <i class="devicon-figma-plain colored" aria-hidden="true"></i>
+              <span>Figma</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!--projects-->
+      <section class="section projects" id="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-intro">A selection of things I have built.</p>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="./images/Screenshot 2026-12-05 161421.png"
+                alt="Screenshot of Project One"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Cinetrack</h3>
+                <p class="project-desc">
+                  a movie tracker app to track your favortire and watched
+                  movies.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link"
+                    >https://cinema-club-iyda.vercel.app</a
+                  >
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="./images/Screenshot 2026-12-05 161742.png"
+                alt="Screenshot of Project Two"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">QuizPop</h3>
+                <p class="project-desc">
+                  a quiz app for adding flashcards and estimate your knowledge
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>html</li>
+                  <li>css</li>
+                  <li>javascript</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link">Live demo</a>
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="assets/images/project-3.jpg"
+                alt="Screenshot of Project Three"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Project Three</h3>
+                <p class="project-desc">
+                  A short description of what the project does and who it is
+                  for.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link">Live demo</a>
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="assets/images/project-4.jpg"
+                alt="Screenshot of Project Four"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Project Four</h3>
+                <p class="project-desc">
+                  A short description of what the project does and who it is
+                  for.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>MySQL</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link">Live demo</a>
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="assets/images/project-5.jpg"
+                alt="Screenshot of Project Five"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Project Five</h3>
+                <p class="project-desc">
+                  A short description of what the project does and who it is
+                  for.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>React</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link">Live demo</a>
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-img"
+                src="assets/images/project-6.jpg"
+                alt="Screenshot of Project Six"
+                width="600"
+                height="380"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Project Six</h3>
+                <p class="project-desc">
+                  A short description of what the project does and who it is
+                  for.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" class="link">Live demo</a>
+                  <a href="#" class="link">Source code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--reviews-->
+      <section class="section reviews" id="reviews">
+        <div class="container">
+          <h2 class="section-title">What clients say</h2>
+          <p class="section-intro">
+            Replace these with real feedback from clients, teachers or
+            teammates.
+          </p>
+
+          <div class="reviews-grid">
+            <figure class="review">
+              <blockquote>
+                <p>
+                  Very good work and easy to communicate with. Delivered on
+                  time.
+                </p>
+              </blockquote>
+              <figcaption>
+                <span class="review-name">Client Name</span>
+                <span class="review-meta">Country</span>
+                <span class="review-stars" aria-label="5 out of 5">★★★★★</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review">
+              <blockquote>
+                <p>
+                  Understood the requirements quickly and solved every problem
+                  we had.
+                </p>
+              </blockquote>
+              <figcaption>
+                <span class="review-name">Client Name</span>
+                <span class="review-meta">Country</span>
+                <span class="review-stars" aria-label="5 out of 5">★★★★★</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review">
+              <blockquote>
+                <p>
+                  Polite, knowledgeable and cooperative. I would work together
+                  again.
+                </p>
+              </blockquote>
+              <figcaption>
+                <span class="review-name">Client Name</span>
+                <span class="review-meta">Country</span>
+                <span class="review-stars" aria-label="4 out of 5">★★★★☆</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!--contact-->
+      <section class="section contact" id="contact">
+        <div class="container contact-inner">
+          <div class="contact-intro">
+            <h2 class="section-title">Let's have a chat</h2>
+            <p>
+              Have a project in mind or want to work together? Send a message
+              and I will reply as soon as I can.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:you@example.com">Farahimahnaz32@gmail.com</a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/your-username"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/your-username"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="#"
+            method="post"
+            novalidate
+          >
+            <div class="field">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!--footer-->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year">2026</span> Mahnaz Farahi. All rights reserved.
+        </p>
+        <a href="#top" class="link">Back to top</a>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
